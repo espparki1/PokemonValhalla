@@ -1,10 +1,12 @@
-# Bosque Quiero y No Puedo (9) - Ruta 3 (11)
-9,North,51,11,South,0
-# Ruta 2 (10) - Ruta 3 (11)
-10,North,0,11,South,10
+# Mariblanca (50) - Plaza municipal (49)
+50,West,0,49,East,0
+# Villa Peral (48) - Plaza municipal (49)
+48,East,0,49,West,0
 # Ruta 1 (8) - Academia Noob Exterior (7)
 8,South,0,7,North,0
 # Bosque Quiero y No Puedo (9) - Ruta 1 (8)
 9,South,0,8,North,0
 # Ruta 2 (10) - Bosque Quiero y No Puedo (9)
 10,West,0,9,East,0
+# Ruta 2 (10) - Villa Peral (48)
+10,East,10,48,West,0

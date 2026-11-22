@@ -1,222 +1,225 @@
 ﻿[000]
-BicycleBGM=Bike
-SurfBGM=Surf
-WildBattleBGM=Battle! (Wild Pokemon)
+PlayerA=POKEMONTRAINER_Red,boy_run.png,boy_bike,boy_surf_offset,boy_run,boy_surf_offset,boy_fish_offset,boy_fish_offset
+PlayerB=POKEMONTRAINER_Leaf,trchar001,girl_bike,girl_surf_offset,girl_run,girl_surf_offset,girl_fish_offset,girl_fish_offset
 TrainerVictoryME=Victory - Trainer.ogg
-Home=47,15,9,2
 WildVictoryME=Victory - Wild Pokemon.ogg
 TrainerBattleBGM=Battle! (Trainer)
-PlayerB=POKEMONTRAINER_Leaf,trchar001,girl_bike,girl_surf_offset,girl_run,girl_surf_offset,girl_fish_offset,girl_fish_offset
-PlayerA=POKEMONTRAINER_Red,boy_run.png,boy_bike,boy_surf_offset,boy_run,boy_surf_offset,boy_fish_offset,boy_fish_offset
+SurfBGM=Surf
+BicycleBGM=Bike
+Home=47,15,9,2
+WildBattleBGM=Battle! (Wild Pokemon)
 [001]
 # Perales
-ShowArea=true
 Outdoor=true
+ShowArea=true
 [002]
 # Intro
-ShowArea=true
 Outdoor=false
+ShowArea=true
 [003]
 # Laboratorio
-HealingSpot=2,8,8
 BattleBack=IndoorB
+HealingSpot=2,8,8
 [004]
 # CasaPrincipal
 [007]
 # Academia Noob Exterior
-ShowArea=false
 MapPosition=0,1,13
 Outdoor=true
+ShowArea=false
 [008]
 # Ruta 1
-ShowArea=true
 MapPosition=0,1,11
 Outdoor=true
+ShowArea=true
 [009]
 # Bosque Quiero y No Puedo
-ShowArea=true
 MapPosition=0,1,9
 Outdoor=true
+ShowArea=true
 [010]
 # Ruta 2
-ShowArea=true
 MapPosition=0,2,9
 Outdoor=true
+ShowArea=true
 [011]
 # Ruta 3
-ShowArea=true
 MapPosition=0,2,8
 Outdoor=true
+ShowArea=true
 [012]
 # Ruta 4
-ShowArea=true
 MapPosition=0,7,9
 Outdoor=true
+ShowArea=true
 [013]
 # Ruta 5
-ShowArea=true
 MapPosition=0,13,9
 Outdoor=true
+ShowArea=true
 [014]
 # Ruta 6
-ShowArea=true
 MapPosition=0,15,7
 Outdoor=true
+ShowArea=true
 [015]
 # Ruta 7
-ShowArea=true
 MapPosition=0,6,7
 Outdoor=true
+ShowArea=true
 [016]
 # Ruta 8
-ShowArea=true
 MapPosition=0,7,2
 Outdoor=true
+ShowArea=true
 [017]
 # Ruta 9
-ShowArea=true
 MapPosition=0,10,4
 Outdoor=true
+ShowArea=true
 [018]
 # Ruta 10
-ShowArea=true
 MapPosition=0,10,13
 Outdoor=true
+ShowArea=true
 [019]
 # Ruta 12
-ShowArea=true
 MapPosition=0,23,6
 Outdoor=true
+ShowArea=true
 [020]
 # Ruta 13
-ShowArea=true
 MapPosition=0,21,18
 Outdoor=true
+ShowArea=true
 [021]
 # Entrada a la capital del reino
-ShowArea=true
 MapPosition=0,2,4
 Outdoor=true
+ShowArea=true
 [022]
 # Descenso al paramo
-ShowArea=true
 MapPosition=0,26,18
 Outdoor=true
+ShowArea=true
 [023]
 # Senda de las trialeras
-ShowArea=true
 MapPosition=0,10,8
 Outdoor=true
+ShowArea=true
 [024]
 # Sierra del manto helado
-ShowArea=true
 MapPosition=0,15,0
 Outdoor=true
-[025]
-# Villa peral
 ShowArea=true
+[025]
+# Villa peral( san blas, plaza, mariblanca, poli,mirador)
 MapPosition=0,5,9
 Outdoor=true
+ShowArea=true
 [026]
 # Resort peras
-ShowArea=true
 MapPosition=0,10,9
 Outdoor=true
+ShowArea=true
 [027]
 # Calle Victoria
-ShowArea=true
 MapPosition=0,26,3
 Outdoor=true
+ShowArea=true
 [028]
 # Liga Pokemon
-ShowArea=true
 MapPosition=0,29,1
 Outdoor=true
+ShowArea=true
 [029]
 # Piltover
-ShowArea=true
 MapPosition=0,18,18
 Outdoor=true
+ShowArea=true
 [030]
 # Distrito Rojo
-ShowArea=true
 MapPosition=0,6,0
 Outdoor=true
+ShowArea=true
 [031]
 # Leyndell
-ShowArea=true
 MapPosition=0,2,2
 Outdoor=true
+ShowArea=true
 [032]
 # Bosque de cerezos
-ShowArea=true
 MapPosition=0,6,4
 Outdoor=true
+ShowArea=true
 [033]
 # Aldea Uwu
-ShowArea=true
 MapPosition=0,10,2
 Outdoor=true
+ShowArea=true
 [034]
 # Lago de Bolarque
-ShowArea=true
 MapPosition=0,12,4
 Outdoor=true
+ShowArea=true
 [035]
 # Hogsmeade
-ShowArea=true
 MapPosition=0,20,0
 Outdoor=true
+ShowArea=true
 [036]
 # Zaun
-ShowArea=true
 MapPosition=0,24,18
 Outdoor=true
+ShowArea=true
 [037]
 # NightCity
-ShowArea=true
 MapPosition=0,15,9
 Outdoor=true
+ShowArea=true
 [038]
 # Terra Fraude
-ShowArea=true
 MapPosition=0,15,5
 Outdoor=true
+ShowArea=true
 [039]
 # Desierto arcano
-ShowArea=true
 MapPosition=0,27,18
 Outdoor=true
+ShowArea=true
 [040]
 # Puerto Piltover
-ShowArea=true
 MapPosition=0,20,16
 Outdoor=true
+ShowArea=true
 [041]
 # Ciudad All Valley
-ShowArea=true
 MapPosition=0,3,6
 Outdoor=true
+ShowArea=true
 [042]
 # Monte Valhalla
-ShowArea=true
 MapPosition=0,12,8
 Outdoor=true
+ShowArea=true
 [043]
 # Warnerworld
-ShowArea=true
 MapPosition=0,8,7
 Outdoor=true
+ShowArea=true
 [044]
 # Ruta 9.1
-ShowArea=true
 MapPosition=0,10,16
 Outdoor=true
+ShowArea=true
 [046]
 # Academia Noob
-ShowArea=true
 MapPosition=0,1,13
 Outdoor=false
+ShowArea=true
 [047]
 # Laboratorio
 BattleBack=IndoorB
+[048]
+# Villa Peral
+ShowArea=true
