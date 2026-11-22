@@ -8,5 +8,3 @@
 9,South,0,8,North,0
 # Ruta 2 (10) - Bosque Quiero y No Puedo (9)
 10,West,0,9,East,0
-# Ruta 2 (10) - Villa Peral (48)
-10,East,10,48,West,0
