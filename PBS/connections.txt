@@ -1,7 +1,3 @@
-# Mariblanca (50) - Plaza municipal (49)
-50,West,0,49,East,0
-# Villa Peral (48) - Plaza municipal (49)
-48,East,0,49,West,0
 # Ruta 1 (8) - Academia Noob Exterior (7)
 8,South,0,7,North,0
 # Bosque Quiero y No Puedo (9) - Ruta 1 (8)
